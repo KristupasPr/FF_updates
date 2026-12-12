@@ -1,7 +1,7 @@
 {
-  "version": "2.1.3",
+  "version": "2.1.4",
   "mandatory": false,
-  "notes": "Sutvarkytas Sheets eksportas: išsaugomos formulės, kraštinės ir spalvos.",
-  "download_url": "https://github.com/KristupasPr/FF_updates/releases/download/ff_t-v2.1.3/invoice_desktop_cert_portable.zip",
-  "sha256": "962b6979108a62e3a00f2b2f2ea0a780e73ba9e74ab13af183dc143c540c0c33"
+  "notes": "Uždarant programa išsaugo juodraštį, Gmail parašas rodomas vienoda pilka spalva ir mažesniais eilučių tarpais, atkurta Windows programos piktograma.",
+  "download_url": "https://github.com/KristupasPr/FF_updates/releases/download/ff_t-v2.1.4/invoice_desktop_cert_portable.zip",
+  "sha256": "0620319793b2054958bbcb8d1cc81502cc572c5930755a502aecdbfb2a16be63"
 }
