@@ -1,7 +1,7 @@
 {
-  "version": "2.1.4",
+  "version": "2.1.5",
   "mandatory": false,
-  "notes": "Uždarant programa išsaugo juodraštį, Gmail parašas rodomas vienoda pilka spalva ir mažesniais eilučių tarpais, atkurta Windows programos piktograma.",
-  "download_url": "https://github.com/KristupasPr/FF_updates/releases/download/ff_t-v2.1.4/invoice_desktop_cert_portable.zip",
-  "sha256": "0620319793b2054958bbcb8d1cc81502cc572c5930755a502aecdbfb2a16be63"
+  "notes": "Gmail juodraščiai kuriami HTML formatu. Parašas, įrašytas žinutės tekste po brūkšneliais, rodomas pilkai ir mažesniais eilučių tarpais.",
+  "download_url": "https://github.com/KristupasPr/FF_updates/releases/download/ff_t-v2.1.5/invoice_desktop_cert_portable.zip",
+  "sha256": "d9fb5b44ce87232fd0f0deff0e402c45e18e218dc40b7fb1ce8a2f3adbda3815"
 }
