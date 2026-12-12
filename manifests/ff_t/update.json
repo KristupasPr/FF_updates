@@ -1,7 +1,7 @@
 {
-  "version": "2.1.5",
+  "version": "2.1.6",
   "mandatory": false,
-  "notes": "Gmail juodraščiai kuriami HTML formatu. Parašas, įrašytas žinutės tekste po brūkšneliais, rodomas pilkai ir mažesniais eilučių tarpais.",
-  "download_url": "https://github.com/KristupasPr/FF_updates/releases/download/ff_t-v2.1.5/invoice_desktop_cert_portable.zip",
-  "sha256": "d9fb5b44ce87232fd0f0deff0e402c45e18e218dc40b7fb1ce8a2f3adbda3815"
+  "notes": "Atkurta programos piktograma Windows lange. Užduočių juostos nuorodos naudoja piktogramą, saugomą už atnaujinamo programos aplanko ribų.",
+  "download_url": "https://github.com/KristupasPr/FF_updates/releases/download/ff_t-v2.1.6/invoice_desktop_cert_portable.zip",
+  "sha256": "b2776436fe1d3819ba613ef31c37fd253ed11dd3d4e9e1dab05b937818268f36"
 }
